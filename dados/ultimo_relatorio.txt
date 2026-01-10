@@ -1,0 +1,33 @@
+
+# 📊 RELATÓRIO DE ANÁLISE - BTC
+**Gerado em:** 09/01/2026 14:52
+**Período dos dados:** 09/01 17:34 a 09/01 17:52
+
+## 📈 ESTATÍSTICAS DESCRITIVAS
+- **Total de registros:** 21
+- **Preço médio:** $91,248.54
+- **Preço mínimo:** $91,114.62 (registrado às 17:36)
+- **Preço máximo:** $91,517.47 (registrado às 17:52)
+- **Volatilidade (desvio padrão):** $122.40
+- **Coeficiente de variação:** 0.13%
+
+## 📅 ANÁLISE TEMPORAL
+- **Variação total no período:** 0.40%
+- **Maior alta em 1 minuto:** 136.33
+- **Maior queda em 1 minuto:** -76.59
+- **Hora com maior preço médio:** 17:00h
+- **Hora com menor preço médio:** 17:00h
+
+## 🎯 RECOMENDAÇÕES BASEADAS EM DADOS
+1. **Tendência atual:** 📈 Alta
+2. **Momento de compra:** 🔴 Aguardar
+3. **Risco:** 🔴 Alto
+
+## 🔍 DETALHES TÉCNICOS
+- **Fonte dos dados:** API Binance
+- **Frequência:** 1 minuto
+- **Pipeline:** Docker + Airflow + Python
+- **Armazenamento:** CSV local (pronto para migração para banco de dados)
+
+---
+*Relatório gerado automaticamente pelo pipeline de Engenharia de Dados*

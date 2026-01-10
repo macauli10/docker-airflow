@@ -1,0 +1,7 @@
+.env
+.py
+pycache__
+__pycache__
+logs
+plugins
+*.log
